@@ -1,8 +1,8 @@
 {
-  "versionName": "3.07",
-  "versionCode": 119,
-  "releasedAt": "2026-11-14",
-  "notes": "A lista da Anjun no celular passa pelo unificador: rua, CEP e bolinhas no mesmo lugar da planilha.",
-  "apkUrl": "https://github.com/ccsouza-dev/erb-rotas-updates/releases/download/v3.07/Erb-Rotas-debug.apk",
+  "versionName": "3.08",
+  "versionCode": 120,
+  "releasedAt": "2026-12-14",
+  "notes": "O app pede o código de acesso para abrir.",
+  "apkUrl": "https://github.com/ccsouza-dev/erb-rotas-updates/releases/download/v3.08/Erb-Rotas-debug.apk",
   "repoUrl": "https://github.com/ccsouza-dev/erb-rotas-updates"
 }
