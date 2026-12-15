@@ -1,8 +1,8 @@
 {
-  "versionName": "3.08",
-  "versionCode": 120,
-  "releasedAt": "2026-12-14",
-  "notes": "O app pede o código de acesso para abrir.",
-  "apkUrl": "https://github.com/ccsouza-dev/erb-rotas-updates/releases/download/v3.08/Erb-Rotas-debug.apk",
+  "versionName": "3.09",
+  "versionCode": 121,
+  "releasedAt": "2026-12-15",
+  "notes": "Bolinhas no mesmo ponto ficam separadas. Voltar ao app não pede o código de novo nem desfaz as entregas.",
+  "apkUrl": "https://github.com/ccsouza-dev/erb-rotas-updates/releases/download/v3.09/Erb-Rotas-debug.apk",
   "repoUrl": "https://github.com/ccsouza-dev/erb-rotas-updates"
 }
