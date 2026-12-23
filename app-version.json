@@ -1,8 +1,8 @@
 {
-  "versionName": "3.10",
-  "versionCode": 122,
-  "releasedAt": "2026-12-17",
-  "notes": "Nome de uma palavra só não grava endereço. Ao abrir, o app apaga esses nomes.",
-  "apkUrl": "https://github.com/ccsouza-dev/erb-rotas-updates/releases/download/v3.10/Erb-Rotas-debug.apk",
+  "versionName": "3.11",
+  "versionCode": 123,
+  "releasedAt": "2026-12-23",
+  "notes": "As baixas da rota voltam depois que o app fica parado. No detalhe do pacote, Desfazer tira o entregue ou o não entregue.",
+  "apkUrl": "https://github.com/ccsouza-dev/erb-rotas-updates/releases/download/v3.11/Erb-Rotas-debug.apk",
   "repoUrl": "https://github.com/ccsouza-dev/erb-rotas-updates"
 }
